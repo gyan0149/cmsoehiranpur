@@ -1,1 +1,173 @@
-{"rev":0}
+{
+ "rev": 1,
+ "teachers": [
+  {
+   "id": "t01",
+   "name": "Ramesh Prasad Goswami",
+   "designation": "HM / Principal",
+   "subject": "History / Civics",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t02",
+   "name": "Sushma Soren",
+   "designation": "PGT",
+   "subject": "Geography",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t03",
+   "name": "Sweta Jha",
+   "designation": "PGT",
+   "subject": "English",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t04",
+   "name": "Dina Besra",
+   "designation": "PGT",
+   "subject": "Commerce",
+   "qualification": "M.Com, B.Ed"
+  },
+  {
+   "id": "t05",
+   "name": "Rakesh Kumar Mishra",
+   "designation": "PGT",
+   "subject": "Hindi",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t06",
+   "name": "Khitish Kumar Saha",
+   "designation": "PGT",
+   "subject": "History",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t07",
+   "name": "Jyoti Soren",
+   "designation": "PGT",
+   "subject": "Physics",
+   "qualification": "M.Sc, B.Ed"
+  },
+  {
+   "id": "t08",
+   "name": "Shubhankar Mondal",
+   "designation": "PGT",
+   "subject": "Mathematics",
+   "qualification": "M.Sc, B.Ed"
+  },
+  {
+   "id": "t09",
+   "name": "Goutam Mohanta",
+   "designation": "PGT",
+   "subject": "Sanskrit",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t10",
+   "name": "Rajesh Murmu",
+   "designation": "TGT",
+   "subject": "English",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t11",
+   "name": "Teresa Soren",
+   "designation": "TGT",
+   "subject": "Sanskrit",
+   "qualification": "BA (Sanskrit), B.Ed"
+  },
+  {
+   "id": "t12",
+   "name": "Rupesh Kumar",
+   "designation": "TGT",
+   "subject": "Economics",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t13",
+   "name": "Sonali Dutta",
+   "designation": "TGT",
+   "subject": "Biology",
+   "qualification": "B.Sc, B.Ed"
+  },
+  {
+   "id": "t14",
+   "name": "Pinki Kumari",
+   "designation": "TGT",
+   "subject": "Home Science",
+   "qualification": "BA, B.Ed"
+  },
+  {
+   "id": "t15",
+   "name": "Nitu Hansdak",
+   "designation": "TGT",
+   "subject": "Hindi",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t16",
+   "name": "Rosina Hembrome",
+   "designation": "TGT",
+   "subject": "Geography",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t17",
+   "name": "Krishna Kumar Singh",
+   "designation": "TGT",
+   "subject": "Hindi",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t18",
+   "name": "Kumud Ranjan Saha",
+   "designation": "TGT",
+   "subject": "Bangla",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t19",
+   "name": "Ainul Bari",
+   "designation": "TGT",
+   "subject": "Urdu",
+   "qualification": "BA, B.Ed"
+  },
+  {
+   "id": "t20",
+   "name": "Nowel Kisku",
+   "designation": "TGT",
+   "subject": "Physical Education",
+   "qualification": "BA, B.Ed"
+  },
+  {
+   "id": "t21",
+   "name": "Sonu William Kisku",
+   "designation": "Lab Assistant",
+   "subject": "Chemistry",
+   "qualification": "M.Sc, B.Ed"
+  },
+  {
+   "id": "t22",
+   "name": "Anand Kumar Das",
+   "designation": "Clerk",
+   "subject": "Office",
+   "qualification": "BA (Economics)"
+  },
+  {
+   "id": "t23",
+   "name": "Koushik Kumar Saha",
+   "designation": "Clerk",
+   "subject": "Office",
+   "qualification": "B.Sc (Science, Mathematics)"
+  },
+  {
+   "id": "t24",
+   "name": "Manik Kumar Saha",
+   "designation": "Clerk",
+   "subject": "Office",
+   "qualification": "BA (Hindi)"
+  }
+ ]
+}

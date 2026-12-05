@@ -10,7 +10,18 @@ export const SCHOOL_LIST: SchoolBase[] = [
 ];
 
 const EXTRAS: Record<string, SchoolExtra> = {
-  "20100902901": { village: "Hiranpur" },
+  "20100902901": {
+    village: "Hiranpur",
+    totalTeachers: 20,
+    bannerPhoto: "hir-school-building.jpg",
+    photos: [
+      { src: "hir-school-building.jpg", caption: "Our school building" },
+      { src: "hir-building-side-view.jpg", caption: "School building and campus trees" },
+    ],
+    infrastructure: {
+      building: { photo: "hir-school-building.jpg" },
+    },
+  },
 };
 
 export const SCHOOLS: School[] = SCHOOL_LIST.map((s) => ({ ...s, ...EXTRAS[s.udise] }));
