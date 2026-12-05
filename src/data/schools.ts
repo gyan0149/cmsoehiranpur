@@ -19,7 +19,10 @@ const EXTRAS: Record<string, SchoolExtra> = {
       { src: "hir-building-side-view.jpg", caption: "School building and campus trees" },
     ],
     infrastructure: {
-      building: { photo: "hir-school-building.jpg" },
+      building: { photo: "hir-school-building.jpg", text: "The school has 3 blocks, each with 1 floor. Building safety certificate No. 1951, dated 04/12/2026, from the Executive Engineer, Building Construction Division, Pakur. It is valid for 2 years from 04/12/2026." },
+    },
+    disclosure: {
+      building: "content/files/building-safety-certificate.jpg",
     },
   },
 };
